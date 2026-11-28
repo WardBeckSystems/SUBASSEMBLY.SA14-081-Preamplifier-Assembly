@@ -6,11 +6,19 @@ Ward-Beck Systems sub-assembly SA14-081. A circuit-board assembly used inside mo
 
 [M520](https://wardbecksystems.github.io/WBSps.ca/PAGES/M520.html) · [M520A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M520A.html)
 
-## Drawings (in the module and console repos)
+## Variants
 
-- [1988 - M520 - 14-081-02-001 - PREAMPLIFIER ASSEMBLY SCHEMATIC.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/INPUT-PRE-AMPS/M520/1988%20-%20M520%20-%2014-081-02-001%20-%20PREAMPLIFIER%20ASSEMBLY%20SCHEMATIC.jpg)
-- [1988 - M520 - 14-081-02-001.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/INPUT-PRE-AMPS/M520/1988%20-%20M520%20-%2014-081-02-001.jpg)
-- [1988 - M520 - 14-081-06-001 - PREAMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/INPUT-PRE-AMPS/M520/1988%20-%20M520%20-%2014-081-06-001%20-%20PREAMPLIFIER%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg)
+Drawing numbers read `14-081-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
+
+| Variant | Drawing numbers | Used in |
+|---|---|---|
+| SA14-081 | 14-081-02-001 (schematic) · 14-081-06-001 (component layout) | M520 |
+
+### SA14-081
+
+- [1988 - M520 - 14-081-02-001 - PREAMPLIFIER ASSEMBLY SCHEMATIC.jpg](https://github.com/WardBeckSystems/MODULES.INPUT-PRE-AMPS.M520-Mono-Input-Module/blob/HEAD/SCHEMATICS/1988%20-%20M520%20-%2014-081-02-001%20-%20PREAMPLIFIER%20ASSEMBLY%20SCHEMATIC.jpg) · `MODULES.INPUT-PRE-AMPS.M520-Mono-Input-Module`
+- [1988 - M520 - 14-081-02-001.jpg](https://github.com/WardBeckSystems/MODULES.INPUT-PRE-AMPS.M520-Mono-Input-Module/blob/HEAD/SCHEMATICS/1988%20-%20M520%20-%2014-081-02-001.jpg) · `MODULES.INPUT-PRE-AMPS.M520-Mono-Input-Module`
+- [1988 - M520 - 14-081-06-001 - PREAMPLIFIER ASSEMBLY COMPONENT LAYOUT.jpg](https://github.com/WardBeckSystems/MODULES.INPUT-PRE-AMPS.M520-Mono-Input-Module/blob/HEAD/SCHEMATICS/1988%20-%20M520%20-%2014-081-06-001%20-%20PREAMPLIFIER%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg) · `MODULES.INPUT-PRE-AMPS.M520-Mono-Input-Module`
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
